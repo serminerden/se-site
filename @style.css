@@ -127,6 +127,13 @@ h1.conference-title { font-family: 'Source Sans 3', sans-serif; font-weight: 600
 .ca-banner span { font-size: 15px; line-height: 1.6; color: #333; }
 .degree-tabs { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
 input[name="degree"] { position: absolute; opacity: 0; pointer-events: none; }
+input[name="season"] { position: absolute; opacity: 0; pointer-events: none; }
+.season-tabs { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+.season-tabs label { padding: 10px 22px; border: 2px solid #7B5EA7; border-radius: 24px; color: #7B5EA7; font-weight: 600; cursor: pointer; font-size: 16px; background: white; transition: all 0.2s; }
+.season-tabs label:hover { background: #DCC9F0; }
+.season-section { display: none; }
+#tab-season1:checked ~ .season-tabs label[for="tab-season1"], #tab-season2:checked ~ .season-tabs label[for="tab-season2"] { background: linear-gradient(135deg, #7B5EA7, #9779C9); color: white; }
+#tab-season1:checked ~ .season-section-1, #tab-season2:checked ~ .season-section-2 { display: block; }
 .degree-tabs label { padding: 10px 22px; border: 2px solid #7B5EA7; border-radius: 24px; color: #7B5EA7; font-weight: 600; cursor: pointer; font-size: 16px; background: white; transition: all 0.2s; }
 .degree-tabs label:hover { background: #DCC9F0; }
 .degree-section { display: none; }
